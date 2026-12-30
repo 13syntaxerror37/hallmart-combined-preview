@@ -481,4 +481,12 @@ html,body,dialog,.drawer-in{scrollbar-width:none}:is(html,body,dialog,.drawer-in
 @media (max-width:1260px){.seek-b{width:auto;border:0;min-width:2.75rem;justify-content:center}.seek-b span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}:root{--hh:4.6rem}.bar-r{gap:.2rem!important}.menu-b.show-m{display:inline-flex}html{scroll-padding-top:5.6rem}}
 @media (max-width:700px){.util{justify-content:center;font-size:.84rem;padding-block:.4rem}.util>span:first-child{display:none}.util .r{gap:1.6rem}.menu-b span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.hero{height:calc(100svh - 4.6rem)}}
 
+/* cookie choices and the privacy line on forms */
+.fine{font-size:.9rem;color:var(--soft)}.fine a{text-decoration:underline}
+.foot-b span>button{margin-left:1.4rem;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}.foot-b span>button:hover{text-decoration:underline}
+.cookies{text-align:left;margin:auto;width:min(34rem,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);overflow:auto;padding:2rem;border:0;background:var(--paper);color:var(--navy)}.cookies::backdrop{background:#0e1c2c99}
+.cookies h3{margin-top:1.3rem}.cookies p,.cookies ul{margin-top:.4rem}.cookies .row{margin-top:1.4rem}
+.ask{position:fixed;inset:auto 0 0;z-index:60;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;padding:1.2rem var(--gut);background:var(--paper);color:var(--navy);border-top:1px solid var(--line);font-size:1rem;text-align:left}.ask p{max-width:46rem}
+@media (max-width:900px){.foot-b span:last-child{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:center}.foot-b a+a,.foot-b span>button{margin-left:0}}
+
 svg.im{display:block;max-width:100%;height:auto;overflow:hidden}.testbar a{font-weight:600}.demo{display:grid;gap:.7rem;max-width:28rem}.demo .btn{justify-content:space-between;gap:1rem;text-align:left}.demo span{font-weight:400;font-size:.9rem;color:var(--soft)}
